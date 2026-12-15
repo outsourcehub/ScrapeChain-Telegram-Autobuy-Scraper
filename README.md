@@ -1,42 +1,54 @@
-# Scrape Chain
+# ScrapeChain — Legacy Self-Hosted Scraper
 
-Open-source, self-hosted Telegram scraper for extracting contract addresses (CAs) from channels/groups and routing them instantly to bots like Blazing. Avoid shared infra delays—control your latency.
+> **Status: legacy / historical.** The current product is the hosted platform at
+> [scrapechainbot.com](https://scrapechainbot.com). It is a separate codebase with a
+> different security model. This repository is preserved for reference.
 
-**Pitch:** Self-host a scraper to get signals faster without bottlenecks.
+## What this was
 
-## Why a Scraper?
+The original ScrapeChain was a self-hosted Telegram scraper. It monitored channels,
+groups, and bots for contract addresses and routed detected contracts to an execution
+bot. It was built for traders who wanted to run their own process and control their own
+hosting.
 
-Traders miss entries due to manual copy-paste or crowded scrapers. This automates detection: listens, extracts CAs, forwards reliably. No misses, dedups, or jitter. For users already on Telegram calls + bots who hate being late.
+## What changed
 
-## Features
+Running a scraper 24/7 is real work: a server, a Telegram session, a process that stays
+alive, and a separate execution bot. Most traders did not want to operate that stack.
+The hosted platform was built to remove that setup: ScrapeChain runs a private bot on an
+isolated machine, and the user configures sources, filters, positions, and exits inside
+Telegram.
 
-- **Listening:** Monitors channels/groups for CAs.
-- **Extraction:** Instant parse, user filters (any sender).
-- **Routing:** Direct to Blazing (<1s exec).
-- **Chains:** SOL, BSC, ETH, BASE, ARB, STORY, MONAD, SONIC, AVAX, BERA.
-- **Safety:** Honeypot checks, dup prevention.
-- **Hosting:** Cloud deploy (24/7, no local PC needed).
-- **Community:** Vote on updates; serious users only.
+The hosted platform is **not** this repository. The hosted execution engine is closed
+source. Do not treat this repository as a security review of the hosted service.
 
-Not a strategy, sniper, or signals—just infra.
+## The old access flow is retired
 
-## Setup
+Earlier versions of this README asked people to DM `@scrapechainbot` and complete a
+referral to receive access to a private repository. That flow is retired. There is no
+DM gate, referral requirement, or private-repo unlock for the current product. Use the
+website to create an account and manage hosting.
 
-1. **Requirements:**
-   - GitHub account.
-   - Telegram: User ID, Bot Token, API ID/Hash [Watch Tutorial On YouTube Here](https://www.youtube.com/watch?v=WEh3kBNFgbk).
+## Scope and chains
 
-2. **Access Repo:**
-   - DM [@scrapechainbot](https://t.me/scrapechainbot) on Telegram.
-   - Use /admin to send GitHub username (multiple msgs OK, bypasses limits).
-   - Complete referral (supports dev).
+This repository documents the legacy self-hosted scraper. Older descriptions listed
+multiple chains (SOL, BSC, ETH, BASE, ARB, STORY, MONAD, SONIC, AVAX, BERA). The current
+hosted product supports **Solana and Robinhood Chain only**. If the legacy description
+and the hosted product disagree, the hosted product is the current description.
 
-3. **Deploy:**
-   - Free cloud hosting tutorial: [Watch Tutorial On YouTube Here](https://www.youtube.com/watch?v=WLJ5uzwNRW4).
-   - Run on 24/7.
+## Security
 
-## Community
+Do not run unknown code with a wallet key or a Telegram session. If you are reviewing
+the hosted platform, start with the Trust Center:
+[scrapechainbot.com/trust](https://scrapechainbot.com/trust).
 
-Join via bot for updates, broadcasts. Feedback drives features—no bloat. Private repo keeps it serious; core open for trust.
+To report a security issue in the hosted service, email
+[security@scrapechainbot.com](mailto:security@scrapechainbot.com). Do not post wallet
+keys, seed phrases, or Telegram session data in a public issue.
 
-Questions? Use /admin in bot.
+## Links
+
+- Hosted product: [scrapechainbot.com](https://scrapechainbot.com)
+- Trust Center: [scrapechainbot.com/trust](https://scrapechainbot.com/trust)
+- About: [scrapechainbot.com/about](https://scrapechainbot.com/about)
+- Security: [scrapechainbot.com/security](https://scrapechainbot.com/security)
