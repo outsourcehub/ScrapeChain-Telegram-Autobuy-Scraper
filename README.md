@@ -43,7 +43,7 @@ the hosted platform, start with the Trust Center:
 [scrapechainbot.com/trust](https://scrapechainbot.com/trust).
 
 To report a security issue in the hosted service, email
-[security@scrapechainbot.com](mailto:security@scrapechainbot.com). Do not post wallet
+[security@scrapechainbot.com](mailto:team@scrapechainbot.com). Do not post wallet
 keys, seed phrases, or Telegram session data in a public issue.
 
 ## Links
